@@ -1,0 +1,11 @@
+# Experiments used torch 2.8.0 with CUDA 12.8. D-FINE has its own requirements.txt.
+torch==2.8.0
+torchvision==0.23.0
+numpy
+pyyaml
+pillow
+pycocotools
+pandas
+scipy
+matplotlib
+pytest
